@@ -1,13 +1,76 @@
+:root {
+  color-scheme: light dark;
+  --bg-start: #eff8fc;
+  --bg-end: #dfeff6;
+  --surface: #ffffff;
+  --surface-muted: #f4f9fc;
+  --border: #d5e6ef;
+  --text-primary: #0f2940;
+  --text-secondary: #48647c;
+  --accent: #0b6e99;
+  --accent-hover: #085678;
+  --shadow-sm: 0 1px 2px rgba(15, 41, 64, 0.05);
+  --shadow-md: 0 10px 30px -12px rgba(15, 41, 64, 0.14);
+
+  --flag-green: #15803d;
+  --flag-green-bg: #dcfce7;
+  --flag-yellow: #a16207;
+  --flag-yellow-bg: #fef9c3;
+  --flag-red: #b91c1c;
+  --flag-red-bg: #fee2e2;
+  --flag-double: #7f1d1d;
+  --flag-double-bg: #fecaca;
+  --flag-purple: #6b21a8;
+  --flag-purple-bg: #f3e8ff;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --bg-start: #0a1926;
+    --bg-end: #0f2436;
+    --surface: #132c40;
+    --surface-muted: #18364e;
+    --border: #254866;
+    --text-primary: #eef6fb;
+    --text-secondary: #a8c3d9;
+    --accent: #56c2eb;
+    --accent-hover: #83d5f3;
+    --shadow-sm: 0 1px 2px rgba(0, 0, 0, 0.25);
+    --shadow-md: 0 14px 36px -14px rgba(0, 0, 0, 0.45);
+
+    --flag-green: #86efac;
+    --flag-green-bg: rgba(21, 128, 61, 0.28);
+    --flag-yellow: #fde047;
+    --flag-yellow-bg: rgba(161, 98, 7, 0.28);
+    --flag-red: #fca5a5;
+    --flag-red-bg: rgba(185, 28, 28, 0.32);
+    --flag-double: #fecaca;
+    --flag-double-bg: rgba(127, 29, 29, 0.45);
+    --flag-purple: #d8b4fe;
+    --flag-purple-bg: rgba(107, 33, 168, 0.32);
+  }
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
 body {
   margin: 0;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Oxygen',
-    'Ubuntu', 'Cantarell', 'Fira Sans', 'Droid Sans', 'Helvetica Neue',
-    sans-serif;
+  min-height: 100vh;
+  background: linear-gradient(160deg, var(--bg-start) 0%, var(--bg-end) 100%);
+  background-attachment: fixed;
+  color: var(--text-primary);
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Roboto', 'Inter',
+    'Helvetica Neue', Arial, sans-serif;
+  line-height: 1.5;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
 
 code {
-  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
-    monospace;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas,
+    'Liberation Mono', 'Courier New', monospace;
 }
